@@ -2,9 +2,8 @@
 
 დეკლარაციები + CompanyInfo ქსელის ძიება და რუკა.
 
-## მუდმივი ლინკი (მეგობარს ეს გაუგზავნე)
+## მუდმივი ლინკი
 
-https://cdn.jsdelivr.net/gh/AlekoQorch/zarbazan-22@main/go.html
+https://cdn.jsdelivr.net/gh/AlekoQorch/zarbazan-22@main/index.html
 
-ეს ლინკი **არ იცვლება**. გვერდი ავტომატურად გადაგიყვანს ცოცხალ საიტზე.
-GitHub Actions ყოველ ~2 საათში (და push-ზე) ახალ tunnel-ს აწვდის და `public-url.txt`-ს განაახლებს.
+ეს ლინკი არ იცვლება და არ საჭიროებს tunnel-ს.

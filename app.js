@@ -1,5 +1,5 @@
 (() => {
-  const API = "/proxy";
+  const API = "https://api.companyinfo.ge/api";
   const state = {
     query: "",
     results: [],
