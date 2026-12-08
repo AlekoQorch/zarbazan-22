@@ -2,10 +2,8 @@
 
 დეკლარაციები + CompanyInfo ქსელის ძიება და რუკა.
 
-## გახსენი აქ
+## მუდმივი ლინკი
 
-ცოცხალი მისამართი ინახება ფაილში `public-url.txt` და GitHub Actions/agent მას განაახლებს.
+https://alder-haze-zvpmu.ship.place/
 
-თუ GitHub Pages ჩაირთვება, მუდმივი იქნება:
-
-https://alekoqorch.github.io/zarbazan-22/
+(არ გახსნა jsDelivr-ით — იქ HTML ტექსტად ჩანს.)
