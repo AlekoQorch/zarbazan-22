@@ -2,11 +2,8 @@
 
 დეკლარაციები + CompanyInfo ქსელის ძიება და რუკა.
 
-## ცოცხალი ლინკი (ავტო-განახლება)
+## მუდმივი ლინკი (როგორც coldcaller)
 
-https://intent-collective-structure-por.trycloudflare.com
+https://alekoqorch.github.io/alex11/kavshirebi/
 
-ეს მისამართი GitHub Actions-მა გამოაქვეყნა და როცა იცვლება, ახალი იწერება `public-url.txt`-ში.
-
-სრულად უვადო ჰოსტინგისთვის ჩართე რეპოში **Settings → Pages → Deploy from branch → main / (root)**.
-მაშინ მუდმივი იქნება: https://alekoqorch.github.io/zarbazan-22/
+განახლება: `AlekoQorch/alex11` → `docs/kavshirebi/` → push `main`-ზე.
