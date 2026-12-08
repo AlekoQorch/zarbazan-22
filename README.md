@@ -2,8 +2,10 @@
 
 დეკლარაციები + CompanyInfo ქსელის ძიება და რუკა.
 
-## მუდმივი ლინკი
+## გახსენი აქ
 
-https://cdn.jsdelivr.net/gh/AlekoQorch/zarbazan-22@main/index.html
+ცოცხალი მისამართი ინახება ფაილში `public-url.txt` და GitHub Actions/agent მას განაახლებს.
 
-ეს ლინკი არ იცვლება და არ საჭიროებს tunnel-ს.
+თუ GitHub Pages ჩაირთვება, მუდმივი იქნება:
+
+https://alekoqorch.github.io/zarbazan-22/
