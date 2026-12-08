@@ -1,0 +1,45 @@
+name: Redeploy static site mirror
+
+on:
+  schedule:
+    - cron: "20 6 */5 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip and deploy to ship.page
+        env:
+          GIT_AUTHOR_NAME: kavshirebi-bot
+          GIT_AUTHOR_EMAIL: bot@users.noreply.github.com
+          GIT_COMMITTER_NAME: kavshirebi-bot
+          GIT_COMMITTER_EMAIL: bot@users.noreply.github.com
+        run: |
+          zip -q /tmp/site.zip index.html styles.css app.js people-index.json
+          RESP=$(curl -sS -X POST "https://ship.page/deploy" \
+            -H "Content-Type: application/zip" \
+            --data-binary @/tmp/site.zip --max-time 120)
+          echo "$RESP"
+          URL=$(python3 -c 'import json,sys; print(json.loads(sys.argv[1])["url"])' "$RESP")
+          test -n "$URL"
+          echo "$URL" > public-url.txt
+          cat > README.md <<MD
+# კავშირები
+
+დეკლარაციები + CompanyInfo ქსელის ძიება და რუკა.
+
+## მუდმივი ლინკი
+
+$URL
+MD
+          git add public-url.txt README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh ship.page mirror URL"
+            git pull --rebase origin main || true
+            git push origin HEAD:main || true
+          fi
