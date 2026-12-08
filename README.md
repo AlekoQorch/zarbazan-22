@@ -2,8 +2,11 @@
 
 დეკლარაციები + CompanyInfo ქსელის ძიება და რუკა.
 
-## მუდმივი ლინკი
+## ცოცხალი ლინკი (ავტო-განახლება)
 
-https://alder-haze-zvpmu.ship.place/
+https://intent-collective-structure-por.trycloudflare.com
 
-(არ გახსნა jsDelivr-ით — იქ HTML ტექსტად ჩანს.)
+ეს მისამართი GitHub Actions-მა გამოაქვეყნა და როცა იცვლება, ახალი იწერება `public-url.txt`-ში.
+
+სრულად უვადო ჰოსტინგისთვის ჩართე რეპოში **Settings → Pages → Deploy from branch → main / (root)**.
+მაშინ მუდმივი იქნება: https://alekoqorch.github.io/zarbazan-22/
